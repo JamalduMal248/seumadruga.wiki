@@ -1,4 +1,6 @@
-# Sistema de Gestão de Restaurante
+
+<img width="442" height="810" alt="Captura de tela 2026-03-27 221740" src="https://github.com/user-attachments/assets/5ff52d70-701e-49b5-a0d9-498870393325" />
+<img width="442" height="810" alt="Captura de tela 2026-03-27 221740" src="https://github.com/user-attachments/assets/84b880b7-d215-4478-9093-80dfcc2bb89f" /># Sistema de Gestão de Restaurante
 
 ## Cenário de negócio / Concepção
 
@@ -41,3 +43,4 @@ O Sistema de Gestão de Restaurante é uma solução composta por:
 - Desempenho (resposta imediata no horario de pico)
 - Disponibilidade (todo horário de funcionamento)
 
+<img width="442" height="810" alt="Captura de tela 2026-03-27 221740" src="https://github.com/user-attachments/assets/d8f69402-8416-420e-ab8c-e9ac5bf18e58" />
